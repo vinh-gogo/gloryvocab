@@ -20,7 +20,7 @@ Open the website and start learning right away: **no account needed**, **no ads 
 
 ## 30-second summary
 
-- **What it is:** a business-English and TOEIC vocabulary library, with a review scheduler and an AI assistant that replies in Vietnamese.
+- **What it is:** a business-English and TOEIC vocabulary library, with a review scheduler and an AI English assistant.
 - **Who it's for:** TOEIC test-takers, students, working professionals and self-learners.
 - **Cost:** the core learning experience is free. The Glory AI assistant is optional: 29,000 VND for 3 months.
 - **What makes it different:** you learn phrases instead of isolated words, reviews are scheduled automatically, and all content is newly written with examples set in workplace contexts.
@@ -31,10 +31,10 @@ Open the website and start learning right away: **no account needed**, **no ads 
 
 | Common problem | How Glory Vocab helps |
 |---|---|
-| You learn isolated words, then use the wrong preposition when you need them | 1,800 fixed collocations, with TOEIC examples and the mistakes Vietnamese speakers commonly make |
+| You learn isolated words, then use the wrong preposition when you need them | 1,800 fixed collocations, with TOEIC examples and notes on common learner mistakes |
 | You forget everything a few days after studying | The system calculates a review date for every card and reminds you right when you are about to forget |
 | You don't know where to start | On your first visit you choose your level and goal, and the website opens the page that suits you |
-| You know the words but can't form natural-sounding sentences | Glory AI assistant: you type in Vietnamese, the AI returns a natural English sentence |
+| You know the words but can't form natural-sounding sentences | Glory AI assistant: type what you want to say in your own language, and the AI returns a natural English sentence |
 | You can't decide between near-synonyms | 600 synonym groups, with short notes on how to tell them apart |
 | You dislike apps full of ads | No ads in the review area |
 
@@ -71,12 +71,12 @@ Open the website and start learning right away: **no account needed**, **no ads 
 
 ### 1. A learning library written for working people
 
-- **Vocabulary:** 6,000 words across 4 levels. This includes **2,000 core TOEIC words**, each with a Vietnamese meaning, part of speech and an example sentence.
-- **Fixed collocations:** 1,800 phrases across 12 workplace topics. Each phrase has a "Details" section covering its structure, interchangeable phrases, mistakes Vietnamese speakers often make, and TOEIC examples in 3 languages.
+- **Vocabulary:** 6,000 words across 4 levels. This includes **2,000 core TOEIC words**, each with clear definitions, part of speech and an example sentence.
+- **Fixed collocations:** 1,800 phrases across 12 workplace topics. Each phrase has a "Details" section covering its structure, interchangeable phrases, common mistakes to avoid, and TOEIC examples in 3 languages.
 - **Synonyms:** 600 groups, each with a "Differences" note in Vietnamese, English and Japanese.
 - **TOEIC paraphrases:** 518 commonly seen paraphrase pairs from Part 5–7, with 4-option practice exercises. Questions you get wrong automatically enter your review queue.
 - **Individual word pages:** examples, word families, synonyms, grammar & collocations, and commonly confused words. More than 1,700 words also include a word-structure breakdown (prefixes, suffixes, roots).
-- **Browse by topic:** 361 workplace topics, and you can search words in both Vietnamese and Japanese.
+- **Browse by topic:** 361 workplace topics, and you can search words in English, Vietnamese and Japanese.
 
 ### 2. Smart review, longer memory
 
@@ -89,11 +89,11 @@ Open the website and start learning right away: **no account needed**, **no ads 
 - **Finish one page, open the next:** no need to hunt for where you left off.
 - **Save a whole page with one tap,** with no need to save words one by one.
 
-### 3. Glory AI – an English assistant that speaks Vietnamese (optional, optimized for phones)
+### 3. Glory AI – your personal AI English assistant (optional, optimized for phones)
 
-![Glory AI: a Vietnamese sentence turned into natural English, split into chunks you can tap to hear](assets/glory-ai-en.svg)
+![Glory AI: a plain sentence turned into natural business English, split into chunks you can tap to hear](assets/glory-ai-en.svg)
 
-- **Speak Vietnamese, get natural English.** Sentences are split into chunks; tap to listen, press and hold to save a chunk as a review card.
+- **Say it in your own language, get natural English.** Sentences are split into chunks; tap to listen, press and hold to save a chunk as a review card.
 - **Snap a photo to learn.** Take a photo of an object, a sign or a passage of text, and the AI shows you how to say it in English. Photos are only used to produce the answer and **are not stored**.
 - **Choose your difficulty:** below 350, 350 to 700, or above 700 TOEIC points.
 - **Unlimited speaking and translation practice.**
