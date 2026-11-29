@@ -101,9 +101,11 @@ Open the website and start learning right away: **no account needed**, **no ads 
 - **Snap a photo to learn.** Take a photo of an object, a sign or a passage of text, and the AI shows you how to say it in English. Photos are only used to produce the answer and **are not stored**.
 - **Choose your difficulty:** below 350, 350 to 700, or above 700 TOEIC points.
 - **Unlimited speaking and translation practice.**
-- **Digitize Part 5–7 exercises:** photograph 1 to 4 pages of an exercise book and the AI turns them into a digital lesson. You can ask for more similar practice questions and group exercises into sets.
+- **Digitize mock tests & generate Parts 1–7 questions:** photograph 1 to 4 pages of a class worksheet or practice test so Glory AI saves it as a digital lesson, groups exercises into sets, and generates new practice questions across all 7 TOEIC Parts.
 - **Hands-free listening:** the AI reads lessons aloud in English while you're on the road or doing housework.
 - **"What to study today" suggestions:** a summary of what you need to review, based on your own data.
+
+![Glory AI animated workflow: snap a class TOEIC mock test on your phone, save it as a digital lesson, and generate new practice questions across Parts 1–7](assets/glory-ai-scan-en.svg)
 
 ### 4. Pronunciation listening and reflex practice
 
@@ -156,7 +158,7 @@ Open the website and start learning right away: **no account needed**, **no ads 
 | Plan | Includes | Price |
 |---|---|---|
 | **Free learning** | Vocabulary, collocations, synonyms, paraphrases, card review, pronunciation listening, statistics, community lessons | **0 VND** |
-| **Glory AI** (optional) | AI assistant, snap-a-photo learning, Part 5–7 exercise digitizing, hands-free listening | **29,000 VND / 3 months** (about 320 VND per day) |
+| **Glory AI** (optional) | AI assistant, snap-a-photo learning, TOEIC Parts 1–7 test digitizing & question generation, hands-free listening | **29,000 VND / 3 months** (about 320 VND per day) |
 
 About Glory AI:
 
@@ -260,7 +262,7 @@ No. It is an independent learning platform and is not affiliated with ETS.
 
 ## English summary
 
-**Glory Vocab** ([gloryvocab.com/en](https://gloryvocab.com/en/)) is a free TOEIC and business-English vocabulary platform: a 6,000-word dictionary (including 2,000 core TOEIC words), 1,800 collocations, 600 synonym groups, 518 TOEIC paraphrase pairs and spaced-repetition flashcards that schedule each review right before you forget. It runs in the browser with no sign-up, works offline, and is available in Vietnamese, English and Japanese. An optional AI coach, Glory AI (29,000 VND for 3 months, one-time payment, no auto-renewal), turns your own language into natural English and turns photos of Part 5–7 practice pages into digital lessons.
+**Glory Vocab** ([gloryvocab.com/en](https://gloryvocab.com/en/)) is a free TOEIC and business-English vocabulary platform: a 6,000-word dictionary (including 2,000 core TOEIC words), 1,800 collocations, 600 synonym groups, 518 TOEIC paraphrase pairs and spaced-repetition flashcards that schedule each review right before you forget. It runs in the browser with no sign-up, works offline, and is available in Vietnamese, English and Japanese. An optional AI coach, Glory AI (29,000 VND for 3 months, one-time payment, no auto-renewal), turns your own language into natural English and turns photos of TOEIC practice tests into digital lessons with new Parts 1–7 questions.
 
 ## 日本語の概要
 

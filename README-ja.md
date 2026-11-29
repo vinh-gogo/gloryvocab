@@ -101,9 +101,11 @@ lang: ja
 - **写真を撮って学ぶ。** 物、看板、文章を撮影すると、AIが英語での言い方を教えてくれます。写真は回答のためにのみ使われ、**保存されません**。
 - **難易度を選択:** TOEIC 350点未満、350〜700点、700点以上。
 - **スピーキングと翻訳の練習は回数無制限。**
-- **Part 5–7 の問題集をデジタル化:** 問題ページを1〜4枚撮影すると、AIがデジタル教材に変換します。似た練習問題の追加リクエストや、問題のグループ分けもできます。
+- **模試プリントをデジタル化＆全7パートの新問題を生成:** 授業で解説された問題ページを1〜4枚撮影すると、Glory AIがデジタル教材として保存。セット管理や、TOEIC全7パート（Part 1〜7）の新しい練習問題の追加生成ができます。
 - **ハンズフリーで聞く:** 移動中や家事の最中に、AIが英語で教材を読み上げます。
 - **「今日の学習」提案:** あなた自身のデータから、復習すべき内容をまとめて提案します。
+
+![Glory AI アニメーション図解:授業のTOEIC模試をスマホで撮影、デジタル教材として保存、全7パートの新しい練習問題を自動生成](assets/glory-ai-scan-ja.svg)
 
 ### 4. 発音リスニングと反射神経のトレーニング
 
@@ -156,7 +158,7 @@ lang: ja
 | プラン | 内容 | 価格 |
 |---|---|---|
 | **無料学習** | 単語、コロケーション、類義語、パラフレーズ、カード復習、発音リスニング、統計、コミュニティレッスン | **0 VND** |
-| **Glory AI**(任意) | AIアシスタント、写真で学習、Part 5–7 問題集のデジタル化、ハンズフリーリスニング | **29,000 VND / 3か月**(1日あたり約320 VND) |
+| **Glory AI**(任意) | AIアシスタント、写真で学習、TOEIC全7パート模試のデジタル化＆新問題生成、ハンズフリーリスニング | **29,000 VND / 3か月**(1日あたり約320 VND) |
 
 Glory AI について:
 
@@ -260,7 +262,7 @@ Glory AI について:
 
 ## English summary
 
-**Glory Vocab** ([gloryvocab.com/en](https://gloryvocab.com/en/)) is a free TOEIC and business-English vocabulary platform: a 6,000-word dictionary (including 2,000 core TOEIC words), 1,800 collocations, 600 synonym groups, 518 TOEIC paraphrase pairs and spaced-repetition flashcards that schedule each review right before you forget. It runs in the browser with no sign-up, works offline, and is available in Vietnamese, English and Japanese. An optional AI coach, Glory AI (29,000 VND for 3 months, one-time payment, no auto-renewal), turns your own language into natural English and turns photos of Part 5–7 practice pages into digital lessons.
+**Glory Vocab** ([gloryvocab.com/en](https://gloryvocab.com/en/)) is a free TOEIC and business-English vocabulary platform: a 6,000-word dictionary (including 2,000 core TOEIC words), 1,800 collocations, 600 synonym groups, 518 TOEIC paraphrase pairs and spaced-repetition flashcards that schedule each review right before you forget. It runs in the browser with no sign-up, works offline, and is available in Vietnamese, English and Japanese. An optional AI coach, Glory AI (29,000 VND for 3 months, one-time payment, no auto-renewal), turns your own language into natural English and turns photos of TOEIC practice tests into digital lessons with new Parts 1–7 questions.
 
 ## 日本語の概要
 
