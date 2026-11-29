@@ -6,6 +6,8 @@ canonical: "https://gloryvocab.com/"
 lang: vi
 ---
 
+![Glory Vocab: thẻ từ vựng minh họa từ "consent"](assets/hero-vi.svg)
+
 # Glory Vocab – Học từ vựng TOEIC & tiếng Anh công sở, miễn phí
 
 **[Glory Vocab (gloryvocab.com)](https://gloryvocab.com/)** giúp bạn học đúng những từ tiếng Anh dùng thật ở văn phòng và trong bài thi TOEIC. Bạn học cách dùng từ, nhớ lâu hơn và được nhắc ôn đúng lúc sắp quên.
@@ -39,6 +41,8 @@ Mở website là học được ngay: **không cần tạo tài khoản**, **kh�
 ---
 
 ## Những con số đáng chú ý
+
+![Biểu đồ nội dung Glory Vocab: 6.000 từ vựng, 2.000 từ TOEIC trọng tâm, 1.800 cụm từ cố định, 600 nhóm từ đồng nghĩa, 518 cặp paraphrase, 361 chủ đề](assets/stats-vi.svg)
 
 | Nội dung | Số lượng |
 |---|---|
@@ -76,6 +80,8 @@ Mở website là học được ngay: **không cần tạo tài khoản**, **kh�
 
 ### 2. Ôn tập thông minh, nhớ lâu hơn
 
+![Đường cong quên lãng: không ôn thì trí nhớ giảm gần về 0 sau một tuần; ôn vào các ngày 1, 3, 7, 14 và 30 giúp giữ trí nhớ ở mức cao](assets/review-curve-vi.svg)
+
 - **Lịch ôn tự động:** mỗi thẻ có ngày ôn riêng, tính theo mức bạn sắp quên.
 - **Chọn mục tiêu mỗi lần ôn:** nhớ nghĩa, phản xạ nhanh hoặc nghe đoán từ.
 - **Tự đọc từ mới:** mỗi thẻ mới xuất hiện là có giọng đọc, bạn có thể tắt.
@@ -84,6 +90,8 @@ Mở website là học được ngay: **không cần tạo tài khoản**, **kh�
 - **Lưu cả trang bằng một chạm,** không cần lưu từng từ.
 
 ### 3. Glory AI – trợ lý tiếng Anh bằng tiếng Việt (tùy chọn, tối ưu cho điện thoại)
+
+![Glory AI: chuyển câu tiếng Việt thành tiếng Anh tự nhiên, tách theo từng cụm có thể bấm để nghe](assets/glory-ai-vi.svg)
 
 - **Nói tiếng Việt, nhận câu tiếng Anh tự nhiên.** Câu được chia thành từng cụm, bấm để nghe, bấm giữ để lưu thành thẻ ôn.
 - **Chụp ảnh để học.** Chụp đồ vật, biển hiệu hoặc đoạn văn, AI chỉ cách nói bằng tiếng Anh. Ảnh chỉ dùng để trả lời và **không được lưu lại**.
