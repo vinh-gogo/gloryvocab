@@ -6,6 +6,8 @@ canonical: "https://gloryvocab.com/en/"
 lang: en
 ---
 
+![Glory Vocab: an index card showing the word "consent"](assets/hero-en.svg)
+
 # Glory Vocab – Learn TOEIC & Business English Vocabulary, Free
 
 **[Glory Vocab (gloryvocab.com)](https://gloryvocab.com/en/)** helps you learn the English words people actually use in the office and on the TOEIC test. You learn how to use each word, remember it longer, and get reminded to review right when you are about to forget it.
@@ -39,6 +41,8 @@ Open the website and start learning right away: **no account needed**, **no ads 
 ---
 
 ## Key numbers
+
+![Bar chart of Glory Vocab content: 6,000 words, 2,000 core TOEIC words, 1,800 collocations, 600 synonym groups, 518 paraphrase pairs, 361 topics](assets/stats-en.svg)
 
 | Content | Count |
 |---|---|
@@ -76,6 +80,8 @@ Open the website and start learning right away: **no account needed**, **no ads 
 
 ### 2. Smart review, longer memory
 
+![Forgetting curve: without review memory drops to near zero within a week; with reviews on days 1, 3, 7, 14 and 30 it stays high](assets/review-curve-en.svg)
+
 - **Automatic review schedule:** every card has its own review date, calculated from how close you are to forgetting it.
 - **Choose a goal for each review:** recall the meaning, quick reflex, or listen and guess the word.
 - **Words read aloud automatically:** every new card is read aloud when it appears, and you can turn this off.
@@ -84,6 +90,8 @@ Open the website and start learning right away: **no account needed**, **no ads 
 - **Save a whole page with one tap,** with no need to save words one by one.
 
 ### 3. Glory AI – an English assistant that speaks Vietnamese (optional, optimized for phones)
+
+![Glory AI: a Vietnamese sentence turned into natural English, split into chunks you can tap to hear](assets/glory-ai-en.svg)
 
 - **Speak Vietnamese, get natural English.** Sentences are split into chunks; tap to listen, press and hold to save a chunk as a review card.
 - **Snap a photo to learn.** Take a photo of an object, a sign or a passage of text, and the AI shows you how to say it in English. Photos are only used to produce the answer and **are not stored**.
