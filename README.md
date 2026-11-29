@@ -59,6 +59,8 @@ Open the website and start learning right away: **no account needed**, **no ads 
 
 ## A 10-minute study session
 
+![Animated 5-step study flow: open Home Today card, study 1 page of 20 words, listen and save, review with 4 rating buttons, and optionally ask Glory AI](assets/study-flow-en.svg)
+
 1. **Open the home page.** The "Today" card tells you what to learn and what to review.
 2. **Study one page.** Each page has 20 words or 10 phrases. The website automatically skips pages you have already mastered.
 3. **Listen and save.** Tap to hear the pronunciation, and save the words you're unsure about for later review.
@@ -70,6 +72,8 @@ Open the website and start learning right away: **no account needed**, **no ads 
 ## Key features
 
 ### 1. A learning library written for working people
+
+![Word detail anatomy for accountable: morpheme breakdown account + -able, workplace example, collocation be accountable for, synonym difference vs responsible, and TOEIC paraphrase](assets/word-anatomy-en.svg)
 
 - **Vocabulary:** 6,000 words across 4 levels. This includes **2,000 core TOEIC words**, each with clear definitions, part of speech and an example sentence.
 - **Fixed collocations:** 1,800 phrases across 12 workplace topics. Each phrase has a "Details" section covering its structure, interchangeable phrases, common mistakes to avoid, and TOEIC examples in 3 languages.
@@ -110,6 +114,8 @@ Open the website and start learning right away: **no account needed**, **no ads 
 
 ### 5. Support for Japanese-speaking learners
 
+![3 Japanese reading layers for consent: Kanji, Furigana and Romaji with live ruby card preview](assets/ja-layers-en.svg)
+
 - All 6,000 Japanese meanings and 1,800 collocations come with **3 reading layers**: Kanji, Furigana and Romaji. You choose the layer that suits you.
 - A dedicated Japanese interface, searchable in Kanji, Hiragana or Romaji.
 - Learners using Vietnamese can show or hide the Japanese content right from their account.
@@ -121,6 +127,8 @@ Open the website and start learning right away: **no account needed**, **no ads 
 - **Most-studied words:** see which TOEIC words the community is paying the most attention to.
 
 ### 7. See your progress clearly
+
+![6-month activity calendar heatmap, daily due card overview, and weekly review breakdown by Vocabulary, Collocations and Synonyms](assets/progress-en.svg)
 
 - A chart of cards reviewed per week or per month, broken down by type.
 - A 6-month activity calendar, so one glance shows whether you study consistently or in fits and starts.

@@ -59,6 +59,8 @@ Mở website là học được ngay: **không cần tạo tài khoản**, **kh�
 
 ## Một buổi học 10 phút
 
+![Hướng dẫn động 5 bước học trong 10 phút: mở thẻ Hôm nay, học 1 trang 20 từ, nghe và lưu, ôn thẻ chấm 4 mức và hỏi Glory AI](assets/study-flow-vi.svg)
+
 1. **Mở trang chủ.** Thẻ "Hôm nay" cho bạn biết cần học gì và ôn gì.
 2. **Học một trang.** Mỗi trang có 20 từ hoặc 10 cụm từ. Website tự bỏ qua những trang bạn đã thuộc.
 3. **Nghe và lưu.** Bấm nghe phát âm, lưu từ nào chưa chắc để ôn sau.
@@ -70,6 +72,8 @@ Mở website là học được ngay: **không cần tạo tài khoản**, **kh�
 ## Tính năng nổi bật
 
 ### 1. Kho học liệu viết cho người đi làm
+
+![Minh họa trang chi tiết từ accountable: tách gốc từ account + -able, ví dụ công sở, cụm từ cố định be accountable for, phân biệt đồng nghĩa và paraphrase TOEIC](assets/word-anatomy-vi.svg)
 
 - **Từ vựng:** 6.000 từ chia thành 4 cấp độ. Trong đó có **2.000 từ TOEIC trọng tâm**, mỗi từ có nghĩa tiếng Việt, loại từ và câu ví dụ.
 - **Cụm từ cố định:** 1.800 cụm chia thành 12 chủ đề công sở. Mỗi cụm có phần "Chi tiết" gồm cấu trúc, cụm có thể thay thế, lỗi người Việt hay mắc và ví dụ TOEIC bằng 3 ngôn ngữ.
@@ -110,6 +114,8 @@ Mở website là học được ngay: **không cần tạo tài khoản**, **kh�
 
 ### 5. Hỗ trợ người học tiếng Nhật
 
+![Minh họa 3 lớp đọc tiếng Nhật cho từ consent: Kanji, Furigana và Romaji kèm thẻ xem trước](assets/ja-layers-vi.svg)
+
 - Toàn bộ 6.000 nghĩa tiếng Nhật và 1.800 cụm từ có **3 lớp đọc**: Kanji, Furigana và Romaji. Bạn chọn lớp phù hợp.
 - Giao diện tiếng Nhật riêng, tìm kiếm được bằng Kanji, Hiragana hoặc Romaji.
 - Người học tiếng Việt có thể ẩn hoặc hiện phần tiếng Nhật ngay trong tài khoản.
@@ -121,6 +127,8 @@ Mở website là học được ngay: **không cần tạo tài khoản**, **kh�
 - **Top từ được học nhiều:** xem từ TOEIC nào đang được cộng đồng quan tâm nhất.
 
 ### 7. Thấy rõ tiến độ
+
+![Lịch hoạt động 6 tháng, số thẻ đến hạn hôm nay và biểu đồ số thẻ đã ôn theo tuần chia theo Từ vựng, Cụm từ cố định và Từ đồng nghĩa](assets/progress-vi.svg)
 
 - Biểu đồ số thẻ đã ôn theo tuần hoặc theo tháng, chia theo từng loại.
 - Lịch hoạt động 6 tháng, nhìn một lần biết mình học đều hay đứt quãng.
